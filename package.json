@@ -1,0 +1,8 @@
+{
+  "name": "codepress-tama-canary",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs"
+  }
+}
